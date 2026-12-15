@@ -10,7 +10,7 @@ This repo teaches AI coding agents (Cursor, Claude Code, Aider, Codex, Windsurf,
   - Operation ID: `lookupAuspiciousDays` matches the SDK method name in camelCase
   - MCP tool: `post_chinese_astrology_calendar_auspicious_days`
 - Auth: `X-API-Key` header
-- Domain: `chinese-astrology` (one of 14+ in the RoxyAPI catalog)
+- Domain: `chinese-astrology` (one of 18+ in the RoxyAPI catalog)
 - MCP server: `https://roxyapi.com/mcp/chinese-astrology`, Streamable HTTP
 
 ## TypeScript SDK
